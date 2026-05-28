@@ -1,0 +1,146 @@
+
+   No   Username             Tweet      Views   Likes     RT  Reply
+   ──────────────────────────────────────────────────────────────
+   1    @Hero_promotesX         50  1,983,208  13,245 12,315  2,938
+   2    @ProfessorCornel        50  1,088,428   5,565    827  2,322
+   3    @figuregpt              50  1,198,904   7,893  1,343  2,033
+   4    @MrCehlos               50    157,952   4,030 14,476  2,466
+   5    @GiFShitpost            50  2,362,483  59,437  6,772    188
+   6    @SkylineETH             50 28,537,674  40,175  9,282 12,092
+   7    @Divinsity              50 173,500,171 2,181,358 312,846 98,274
+   8    @daveontheway           50    428,244   6,890  1,524  2,538
+   9    @sirceen                50    491,926  13,908    853  1,960
+   10   @0xaurSkyo              50  7,278,576  15,922  4,220  6,820
+   11   @SerConnorr             50  1,956,506  17,079  6,953  8,669
+   12   @nongagwani             50  6,607,298  87,034 28,239  5,072
+   13   @TomisinWhyte           50  1,302,411   9,109    980  1,218
+   14   @GIGME01                50  2,888,132   5,959  1,532  4,752
+   15   @Fatimabadam            50    288,231  10,972 11,794  9,435
+   16   @Jammer2233             50  7,513,140  37,958  6,333  1,942
+   17   @Cloudd                 50    132,223   4,709  1,070  2,818
+   18   @Funfor10k_new          50 20,372,505  74,362 15,738    419
+   19   @TheSultaan001          50 12,309,243  55,582  9,890 17,358
+   20   @niftyisland            50     90,746   2,451    737    341
+   21   @prince_antt01          50 13,217,065 290,233 73,667  1,344
+   22   @wholsomevideos         50 67,426,075 194,649 59,111  7,903
+   23   @BtcTopraktan           50  2,647,776  11,043  2,413  1,174
+   24   @TheLinzerShow          50 10,671,034 230,194 82,873  6,441
+   25   @DrAnnieHickox          50  1,083,621  80,854 17,061  1,653
+   26   @aalikali3X             50 12,079,745 428,806 96,253  2,147
+   27   @HarmonyUsInc           50 18,148,334 184,137 49,588 14,780
+   28   @WilliamRamseyIn        50 11,846,051 143,975 48,111  3,500
+   29   @walsxbt                50    974,191   8,623    298  3,796
+   30   @dommydescovy           50 182,624,039 2,360,977 697,101 45,187
+   31   @lochie_sol             50    552,931   5,821    671  1,632
+   32   @vvsingonchain          50    968,205   9,268  2,629  4,021
+   33   @rhnzvrgr               50  4,012,148  10,693  3,455  4,100
+   34   @SolanaRockets          50 21,094,673 151,118 10,947  5,724
+   35   @internetanarch         50 74,931,470 421,806 98,510 32,560
+   36   @Drenn0829              50  5,172,745  74,777 215,373 45,285
+   37   @ylevi0                 50 30,297,210 119,956  6,184  2,967
+   38   @patttdotcom            50  2,406,963  84,645 115,822 18,526
+   39   @altaaf_ML              50 14,717,443 321,664 96,427 16,153
+   40   @Crypto_Genius09        50  1,719,955   3,458  1,954  2,271
+   41   @AlchemistTheOG         50  1,332,189   3,028    257    968
+   42   @Elizacreatez           50  7,376,747  78,619  9,041  9,147
+   43   @OocTobeyM              50 364,992,590 1,006,456 130,936 55,131
+   44   @Cyber_Warriorr         50  1,541,238  11,847  1,300  2,860
+   45   @bruca                  50  1,044,016  16,887  3,090  8,179
+   46   @borsacafe_             50 16,424,670  51,978  5,620 13,985
+   47   @maxxmalist             50  5,155,564  24,326  2,389  1,374
+   48   @AliceInfoAi            50 115,539,566 109,130 28,315  7,386
+   49   @Motiondyor             50     53,926   2,865    905  1,435
+   50   @koop0x                 50    785,932   4,294    391  3,170
+   51   @poshzilla              50    179,312     560     52    159
+   52   @Crypto_Neuz            50 17,479,408 100,018  5,815 33,419
+   53   @G0tzeWeb3              50    180,487  10,798  2,090  9,528
+   54   @wavycreator_           50 62,675,888 1,114,563 411,964 42,829
+   55   @anglio                 50  1,122,029   7,349    627  2,250
+   56   @w1zar9                 50    370,935   1,293    250    504
+   57   @arescoins              50    674,029  15,372  3,024  5,557
+   58   @theyfwstoner           50  1,382,722  31,612 19,629 10,804
+
+   ✅ Selesai — Views tersedia: 58 akun | Fallback follower: 0 akun
+
+══════════════════════════════════════════════════════════════════════════════
+🏆 TOP 65 AKUN TERBAIK — Belum Di-Follow Balik oleh @daremarket
+══════════════════════════════════════════════════════════════════════════════
+   Followers diperiksa  : 2,665
+   Akun ≥10,000         : 65
+   Belum di-follow balik: 58
+   Data valid           : 58 | No data: 0
+
+No   Username                Followers      Rate  Metode  Kategori                Avg[👁 Views | ❤ Likes | 🔁 RT | 💬 Reply]
+──────────────────────────────────────────────────────────────────────────────────────────────────────────────
+1    @MrCehlos                  45,228   25.565%  VIEW  🔥 VIRAL    [V]  [   3,159 |    80.6 | 289.5 |  49.3]  [✓]
+2    @G0tzeWeb3                 23,471   24.136%  VIEW  🔥 VIRAL    [V]  [   3,610 |   216.0 |  41.8 | 190.6]  [✓]
+3    @Fatimabadam               13,534   21.811%  VIEW  🔥 VIRAL    [V]  [   5,765 |   219.4 | 235.9 | 188.7]  [✓]
+4    @Motiondyor                27,545   16.652%  VIEW  🔥 VIRAL    [V]  [   1,079 |    57.3 |  18.1 |  28.7]  [✓]
+5    @patttdotcom               21,852   15.450%  VIEW  🔥 VIRAL    [V]  [  48,139 | 1,692.9 | 2,316.4 | 370.5]  [✓]
+6    @Drenn0829                 18,842   12.399%  VIEW  🔥 VIRAL    [V]  [ 103,455 | 1,495.5 | 4,307.5 | 905.7]  [ ]
+7    @Cloudd                    34,006   11.574%  VIEW  🔥 VIRAL    [V]  [   2,644 |    94.2 |  21.4 |  56.4]  [✓]
+8    @DrAnnieHickox             12,230   11.068%  VIEW  🔥 VIRAL    [V]  [  21,672 | 1,617.1 | 341.2 |  33.1]  [ ]
+9    @theyfwstoner              12,289    7.470%  VIEW  🔥 VIRAL    [V]  [  27,654 |   632.2 | 392.6 | 216.1]  [✓]
+10   @arescoins                 63,514    5.651%  VIEW  🔥 VIRAL    [V]  [  13,481 |   307.4 |  60.5 | 111.1]  [✓]
+11   @niftyisland              108,253    5.453%  VIEW  🔥 VIRAL    [V]  [   1,815 |    49.0 |  14.7 |   6.8]  [✓]
+12   @aalikali3X                25,086    5.197%  VIEW  🔥 VIRAL    [V]  [ 241,595 | 8,576.1 | 1,925.1 |  42.9]  [✓]
+13   @bruca                    222,575    4.560%  VIEW  ⚡ TINGGI   [V]  [  20,880 |   337.7 |  61.8 | 163.6]  [✓]
+14   @sirceen                   14,669    4.369%  VIEW  ⚡ TINGGI   [V]  [   9,839 |   278.2 |  17.1 |  39.2]  [✓]
+15   @daveontheway              13,792    4.099%  VIEW  ⚡ TINGGI   [V]  [   8,565 |   137.8 |  30.5 |  50.8]  [✓]
+16   @TheLinzerShow             12,273    3.892%  VIEW  ⚡ TINGGI   [V]  [ 213,421 | 4,603.9 | 1,657.5 | 128.8]  [✓]
+17   @altaaf_ML                 21,990    3.825%  VIEW  ⚡ TINGGI   [V]  [ 294,349 | 6,433.3 | 1,928.5 | 323.1]  [ ]
+18   @prince_antt01             74,286    3.341%  VIEW  ⚡ TINGGI   [V]  [ 264,341 | 5,804.7 | 1,473.3 |  26.9]  [ ]
+19   @wavycreator_              14,454    3.298%  VIEW  ⚡ TINGGI   [V]  [1,253,518 | 22,291.3 | 8,239.3 | 856.6]  [✓]
+20   @GiFShitpost              130,979    3.113%  VIEW  ⚡ TINGGI   [V]  [  47,250 | 1,188.7 | 135.4 |   3.8]  [✓]
+21   @SerConnorr                10,804    2.913%  VIEW  ⚡ TINGGI   [V]  [  39,130 |   341.6 | 139.1 | 173.4]  [✓]
+22   @vvsingonchain            151,430    2.746%  VIEW  ⚡ TINGGI   [V]  [  19,364 |   185.4 |  52.6 |  80.4]  [✓]
+23   @nongagwani                19,426    2.402%  VIEW  ⚡ TINGGI   [V]  [ 132,146 | 1,740.7 | 564.8 | 101.4]  [✓]
+24   @Hero_promotesX            19,102    2.354%  VIEW  ⚡ TINGGI   [V]  [  39,664 |   264.9 | 246.3 |  58.8]  [✓]
+25   @lochie_sol                16,790    2.181%  VIEW  ⚡ TINGGI   [V]  [  11,059 |   116.4 |  13.4 |  32.6]  [✓]
+26   @dommydescovy              11,714    2.131%  VIEW  ⚡ TINGGI   [V]  [3,652,481 | 47,219.5 | 13,942.0 | 903.7]  [ ]
+27   @WilliamRamseyIn           18,542    2.116%  VIEW  ⚡ TINGGI   [V]  [ 236,921 | 2,879.5 | 962.2 |  70.0]  [✓]
+28   @walsxbt                   30,301    2.115%  VIEW  ⚡ TINGGI   [V]  [  19,484 |   172.5 |   6.0 |  75.9]  [✓]
+29   @koop0x                   237,704    1.856%  VIEW  📊 SEDANG   [V]  [  15,719 |    85.9 |   7.8 |  63.4]  [✓]
+30   @HarmonyUsInc              47,015    1.805%  VIEW  📊 SEDANG   [V]  [ 362,967 | 3,682.7 | 991.8 | 295.6]  [✓]
+31   @Divinsity                 73,738    1.788%  VIEW  📊 SEDANG   [V]  [3,470,003 | 43,627.2 | 6,256.9 | 1,965.5]  [✓]
+32   @Elizacreatez              88,578    1.683%  VIEW  📊 SEDANG   [V]  [ 147,535 | 1,572.4 | 180.8 | 182.9]  [✓]
+33   @Cyber_Warriorr            12,743    1.494%  VIEW  📊 SEDANG   [V]  [  30,825 |   236.9 |  26.0 |  57.2]  [✓]
+34   @figuregpt                 16,663    1.391%  VIEW  📊 SEDANG   [V]  [  23,978 |   157.9 |  26.9 |  40.7]  [✓]
+35   @anglio                   192,552    1.368%  VIEW  📊 SEDANG   [V]  [  22,441 |   147.0 |  12.5 |  45.0]  [✓]
+36   @ProfessorCornel           11,763    1.303%  VIEW  📊 SEDANG   [V]  [  21,769 |   111.3 |  16.5 |  46.4]  [✓]
+37   @Crypto_Neuz               30,926    1.212%  VIEW  📊 SEDANG   [V]  [ 349,588 | 2,000.4 | 116.3 | 668.4]  [✓]
+38   @TomisinWhyte             109,416    1.130%  VIEW  📊 SEDANG   [V]  [  26,048 |   182.2 |  19.6 |  24.4]  [✓]
+39   @TheSultaan001             12,661    1.035%  VIEW  📊 SEDANG   [V]  [ 246,185 | 1,111.6 | 197.8 | 347.2]  [✓]
+40   @internetanarch            21,982    0.956%  VIEW  📊 SEDANG   [V]  [1,498,629 | 8,436.1 | 1,970.2 | 651.2]  [✓]
+41   @SolanaRockets             15,307    0.902%  VIEW  📊 SEDANG   [V]  [ 421,893 | 3,022.4 | 218.9 | 114.5]  [✓]
+42   @w1zar9                    83,735    0.891%  VIEW  📊 SEDANG   [V]  [   7,419 |    25.9 |   5.0 |  10.1]  [✓]
+43   @Crypto_Genius09           20,185    0.824%  VIEW  📊 SEDANG   [V]  [  34,399 |    69.2 |  39.1 |  45.4]  [✓]
+44   @GIGME01                   21,362    0.806%  VIEW  📊 SEDANG   [V]  [  57,763 |   119.2 |  30.6 |  95.0]  [✓]
+45   @Jammer2233                24,813    0.751%  VIEW  📊 SEDANG   [V]  [ 150,263 |   759.2 | 126.7 |  38.8]  [ ]
+46   @rhnzvrgr                  33,924    0.745%  VIEW  📊 SEDANG   [V]  [  80,243 |   213.9 |  69.1 |  82.0]  [✓]
+47   @BtcTopraktan              30,380    0.732%  VIEW  📊 SEDANG   [V]  [  52,956 |   220.9 |  48.3 |  23.5]  [✓]
+48   @maxxmalist                26,335    0.644%  VIEW  📊 SEDANG   [V]  [ 103,111 |   486.5 |  47.8 |  27.5]  [✓]
+49   @borsacafe_                49,187    0.640%  VIEW  📊 SEDANG   [V]  [ 328,493 | 1,039.6 | 112.4 | 279.7]  [✓]
+50   @poshzilla                 49,256    0.636%  VIEW  📊 SEDANG   [V]  [   3,586 |    11.2 |   1.0 |   3.2]  [ ]
+51   @0xaurSkyo                 10,385    0.616%  VIEW  📊 SEDANG   [V]  [ 145,572 |   318.4 |  84.4 | 136.4]  [✓]
+52   @Funfor10k_new             12,693    0.526%  VIEW  📊 SEDANG   [V]  [ 407,450 | 1,487.2 | 314.8 |   8.4]  [ ]
+53   @wholsomevideos            17,901    0.499%  VIEW  📉 RENDAH   [V]  [1,348,522 | 3,893.0 | 1,182.2 | 158.1]  [ ]
+54   @AlchemistTheOG            22,569    0.484%  VIEW  📉 RENDAH   [V]  [  26,644 |    60.6 |   5.1 |  19.4]  [✓]
+55   @ylevi0                   162,271    0.466%  VIEW  📉 RENDAH   [V]  [ 605,944 | 2,399.1 | 123.7 |  59.3]  [✓]
+56   @OocTobeyM                113,498    0.393%  VIEW  📉 RENDAH   [V]  [7,299,852 | 20,129.1 | 2,618.7 | 1,102.6]  [✓]
+57   @SkylineETH               133,530    0.333%  VIEW  📉 RENDAH   [V]  [ 570,753 |   803.5 | 185.6 | 241.8]  [✓]
+58   @AliceInfoAi               29,827    0.163%  VIEW  📉 RENDAH   [V]  [2,310,791 | 2,182.6 | 566.3 | 147.7]  [✓]
+
+━━━ KETERANGAN ━━━
+  Metode VIEW  [V] : Rate = (likes + RT×2 + reply×3) / total_views × 100
+                     Denominator = tayangan NYATA tweet — lebih akurat
+  Metode FLLW  [F] : Rate = (likes + RT×2 + reply×3) / tweet / followers × 100
+                     Dipakai jika Twitter tidak mengembalikan data views
+
+  Kategori : 🔥 VIRAL ≥5%  |  ⚡ TINGGI ≥2%  |  📊 SEDANG ≥0.5%  |  📉 RENDAH >0%
+  Kolom avg: rata-rata PER TWEET dari 50 tweet terbaru yang berhasil diambil
+
+
+✅ Selesai!
+
+Tekan Enter untuk keluar...
